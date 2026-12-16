@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nainavarapu Tarun — Computer Science Student | Software Engineering &amp; Agentic AI</title>
+  <meta name="description" content="Portfolio of Nainavarapu Tarun — Computer Science Student specializing in Software Engineering &amp; Agentic AI, featuring an interactive 3D developer avatar and practical web &amp; hackathon projects." />
+  <meta name="author" content="Nainavarapu Tarun" />
+  <meta name="robots" content="index, follow" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="theme-color" content="#0A0A0A" />
+  <link rel="canonical" href="https://tarunxd04.github.io/Portfolio/" />
+
+  <!-- Open Graph / Social Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nainavarapu Tarun — Computer Science Student | Software Engineering &amp; Agentic AI" />
+  <meta property="og:description" content="Computer Science Student specializing in Software Engineering &amp; Agentic AI, building practical software and interactive web applications." />
+  <meta property="og:url" content="https://tarunxd04.github.io/Portfolio/" />
+  <meta property="og:image" content="https://tarunxd04.github.io/Portfolio/assets/tarun-avatar-3d.png" />
+  <meta property="og:image:alt" content="3D Developer Avatar of Nainavarapu Tarun" />
+
+  <!-- Twitter / X Metadata -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nainavarapu Tarun — Computer Science Student | Software Engineering &amp; Agentic AI" />
+  <meta name="twitter:description" content="Computer Science Student specializing in Software Engineering &amp; Agentic AI, building practical software and interactive web applications." />
+  <meta name="twitter:image" content="https://tarunxd04.github.io/Portfolio/assets/tarun-avatar-3d.png" />
+
+  <!-- Structured Data: Person Schema -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Nainavarapu Tarun",
+      "jobTitle": "Computer Science Student | Software Engineering & Agentic AI",
+      "description": "Computer Science student at KL University specializing in Agentic AI and Automation, focused on software engineering and practical intelligent applications.",
+      "url": "https://tarunxd04.github.io/Portfolio/",
+      "image": "https://tarunxd04.github.io/Portfolio/assets/tarun-avatar-3d.png",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "KL University",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Vaddeswaram, Vijayawada",
+          "addressCountry": "IN"
+        }
+      },
+      "sameAs": [
+        "https://github.com/Tarunxd04",
+        "https://www.linkedin.com/in/nainavarapu-tarun-1aa66840a/",
+        "https://discord.com/users/723782442065854516"
+      ]
+    }
+  </script>
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23FF7A1A'/%3E%3Cstop offset='100%25' stop-color='%23FF9F43'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230A0A0A' stroke='url(%23g)' stroke-width='4'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='34' fill='%23F5F5F5'%3ED%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800;1,900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Prevent Preloader Flash on Repeat Session Visits -->
+  <script>
+    try {
+      if (
+        sessionStorage.getItem('tarun_portfolio_preloader_seen') === '1' ||
+        (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)
+      ) {
+        document.documentElement.classList.add('preloader-skip');
+      }
+    } catch (e) {}
+  </script>
+
+  <!-- Zero-build Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Inter', 'system-ui', 'sans-serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            obsidian: '#0A0A0A',
+            surface: '#161616',
+            surfaceRaised: '#1F1F1F',
+            amberAccent: '#FF7A1A',
+            amberLight: '#FF9F43',
+            textPrimary: '#F5F5F5',
+            textMuted: '#9CA3AF',
+          },
+          animation: {
+            marquee: 'marquee 18s linear infinite',
+          },
+          keyframes: {
+            marquee: {
+              '0%': { transform: 'translateX(0%)' },
+              '100%': { transform: 'translateX(-50%)' },
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Three.js, GSAP & Lenis (pinned with SRI) -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" integrity="sha384-CI3ELBVUz9XQO+97x6nwMDPosPR5XvsxW2ua7N1Xeygeh1IxtgqtCkGfQY9WWdHu" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script defer src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js" integrity="sha384-eD5ubmuCcvTdCADWuSchJYE7wcj2nzNr0itbrh6w/KJyBiltSZ8w3VFRBSWu5YQ8" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+<body class="bg-obsidian text-textPrimary antialiased selection:bg-amberAccent/30 selection:text-white">
+
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[120] focus:px-4 focus:py-2 focus:rounded-full focus:bg-obsidian focus:text-amberLight focus:border focus:border-amberAccent">
+    Skip to main content
+  </a>
+
+  <div id="scroll-progress-bar" aria-hidden="true" class="fixed top-0 left-0 right-0 h-[2px] z-[110] origin-left scale-x-0 bg-gradient-to-r from-amberAccent to-amberLight pointer-events-none"></div>
+
+  <div id="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       1. DARK SESSION-AWARE PRELOADER
+  ========================================================== -->
+  <div id="preloader" aria-hidden="true" class="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-obsidian text-textPrimary overflow-hidden">
+    <div class="absolute top-6 left-6 right-6 flex items-center justify-between font-mono text-xs uppercase tracking-widest text-textMuted">
+      <span>TARUN.DEV // 3D AVATAR INIT</span>
+      <span>VIJAYAWADA, IN</span>
+    </div>
+
+    <div class="w-full overflow-hidden py-8 border-y border-white/10 bg-surface/60 select-none">
+      <div class="flex whitespace-nowrap animate-marquee font-display font-extrabold uppercase text-4xl sm:text-6xl md:text-7xl tracking-tight text-textPrimary">
+        <span class="mx-6">COMPUTER SCIENCE STUDENT • <em class="italic text-amber-gradient">SOFTWARE ENGINEERING</em> • AGENTIC AI •</span>
+        <span class="mx-6">COMPUTER SCIENCE STUDENT • <em class="italic text-amber-gradient">SOFTWARE ENGINEERING</em> • AGENTIC AI •</span>
+      </div>
+    </div>
+
+    <div class="mt-10 flex items-center gap-3 px-6 py-3 rounded-full bg-surface text-textPrimary border border-amberAccent/40 shadow-[0_0_28px_rgba(255,122,26,0.2)]">
+      <span class="w-2.5 h-2.5 rounded-full bg-amberAccent animate-pulse"></span>
+      <span id="preloader-text" class="font-mono text-sm tracking-widest font-semibold">LOADING 0%</span>
+    </div>
+
+    <div class="absolute bottom-6 font-mono text-[11px] uppercase tracking-[0.22em] text-textMuted">
+      INITIALIZING INTERACTIVE 3D STAGE
+    </div>
+  </div>
+
+  <!-- =========================================================
+       2. NAVBAR
+  ========================================================== -->
+  <header id="navbar" class="ds-navbar fixed top-0 left-0 right-0 z-50 border-b border-white/[0.06]">
+    <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-14 h-16 sm:h-[72px] flex items-center justify-between gap-4">
+      <a href="#hero" aria-label="Tarun.dev Home" class="flex items-center gap-3 shrink-0 group hover-target">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amberAccent to-amberLight p-[1.5px] shadow-[0_0_18px_rgba(255,122,26,0.38)] group-hover:scale-105 transition-transform">
+          <div class="w-full h-full rounded-[10px] bg-obsidian flex items-center justify-center font-display font-extrabold text-base text-textPrimary">
+            D
+          </div>
+        </div>
+        <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-textPrimary">
+          Tarun<span class="text-amberLight">.dev</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center md:gap-6 lg:gap-8 text-xs xl:text-sm font-medium text-textMuted">
+        <a href="#about" data-nav="about" class="nav-link-item hover:text-textPrimary whitespace-nowrap hover-target">About</a>
+        <a href="#projects" data-nav="projects" class="nav-link-item hover:text-textPrimary whitespace-nowrap hover-target">Projects</a>
+        <a href="#mindset" data-nav="mindset" class="nav-link-item hover:text-textPrimary whitespace-nowrap hover-target">Mindset</a>
+        <a href="#tech-stack" data-nav="tech-stack" class="nav-link-item hover:text-textPrimary whitespace-nowrap hover-target">Skills</a>
+        <a href="#education" data-nav="education" class="nav-link-item hover:text-textPrimary whitespace-nowrap hover-target">Education</a>
+        <a href="#contact" data-nav="contact" class="nav-link-item hover:text-textPrimary whitespace-nowrap hover-target">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 sm:gap-3 shrink-0">
+        <button id="search-trigger-btn" type="button" aria-label="Open portfolio search" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-surface/90 border border-white/10 text-textMuted hover:text-textPrimary hover:border-amberAccent/50 transition-colors hover-target">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16z"/></svg>
+          <span class="hidden sm:inline font-mono text-[11px]">Search</span>
+        </button>
+
+        <a href="#contact" class="hidden sm:inline-flex ds-btn-primary px-5 py-2 text-xs whitespace-nowrap hover-target">
+          Let's Connect
+        </a>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden p-2 rounded-full bg-surface border border-white/10 text-textPrimary hover-target">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden border-t border-white/10 bg-obsidian/95 backdrop-blur-xl px-6 py-5 space-y-4">
+      <nav aria-label="Mobile Navigation" class="flex flex-col space-y-3 text-sm font-medium text-zinc-300">
+        <a href="#about" class="mobile-nav-link hover:text-amberLight">About</a>
+        <a href="#projects" class="mobile-nav-link hover:text-amberLight">Projects</a>
+        <a href="#mindset" class="mobile-nav-link hover:text-amberLight">Engineering Mindset</a>
+        <a href="#tech-stack" class="mobile-nav-link hover:text-amberLight">Skills &amp; AI Interests</a>
+        <a href="#education" class="mobile-nav-link hover:text-amberLight">Education &amp; Milestones</a>
+        <a href="#contact" class="mobile-nav-link hover:text-amberLight">Contact</a>
+      </nav>
+      <div class="pt-3 border-t border-white/10 flex items-center gap-2 font-mono text-xs text-amberLight">
+        <span class="w-2 h-2 rounded-full bg-amberAccent animate-pulse"></span>
+        Open to Summer 2027 Internships
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       SEARCH MODAL OVERLAY
+  ========================================================== -->
+  <div id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-modal-label" hidden class="ds-search-modal fixed inset-0 z-[90] bg-black/80 backdrop-blur-md flex items-start justify-center p-4 sm:p-8 pt-16 sm:pt-20 overflow-y-auto">
+    <div class="w-full max-w-4xl rounded-3xl bg-[#121212] border border-white/10 shadow-2xl overflow-hidden">
+      <div class="p-4 sm:p-5 border-b border-white/10 flex items-center gap-3">
+        <svg class="w-5 h-5 text-amberAccent shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16z"/></svg>
+        <label id="search-modal-label" for="portfolio-search-input" class="sr-only">Search portfolio</label>
+        <input id="portfolio-search-input" type="search" placeholder="Search projects, skills, education, or sections..." class="w-full bg-transparent text-textPrimary placeholder-textMuted text-base sm:text-lg font-medium border-0 focus:outline-none" />
+        <button id="search-close-btn" type="button" aria-label="Close search" class="px-3 py-1 rounded-full bg-surfaceRaised border border-white/10 font-mono text-xs text-textMuted hover:text-textPrimary shrink-0">
+          Esc
+        </button>
+      </div>
+
+      <div class="px-4 sm:px-5 py-3 border-b border-white/10 flex items-center gap-2 overflow-x-auto no-scrollbar">
+        <button type="button" data-search-cat="all" class="ds-chip search-cat-chip is-active">All</button>
+        <button type="button" data-search-cat="projects" class="ds-chip search-cat-chip">Projects</button>
+        <button type="button" data-search-cat="skills" class="ds-chip search-cat-chip">Skills</button>
+        <button type="button" data-search-cat="ai" class="ds-chip search-cat-chip">AI &amp; ML</button>
+        <button type="button" data-search-cat="education" class="ds-chip search-cat-chip">Education</button>
+        <button type="button" data-search-cat="contact" class="ds-chip search-cat-chip">Contact</button>
+      </div>
+
+      <div class="p-4 sm:p-6 space-y-4">
+        <div class="flex items-center justify-between">
+          <span class="font-mono text-xs uppercase tracking-widest text-textMuted">Trending &amp; Quick Jump</span>
+          <span id="search-results-count" class="font-mono text-xs text-amberLight">6 items</span>
+        </div>
+
+        <div id="search-results-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <a href="#projects" data-search-item data-cat="projects ai" data-keywords="torque iq sih smart india hackathon 2026 maritime leaflet react typescript" class="search-result-card ds-project-card rounded-2xl p-3 block group">
+            <div class="project-thumb-frame rounded-xl border border-white/10 bg-obsidian mb-3 overflow-hidden">
+              <img src="assets/torque-iq-preview.jpg" alt="Torque IQ live map interface" width="1024" height="478" onerror="this.style.display='none'" class="w-full h-auto block" />
+              <span class="font-mono text-[11px] text-amberLight/70 absolute pointer-events-none sr-only">TORQUE IQ // SIH 2026</span>
+            </div>
+            <p class="font-semibold text-sm text-textPrimary group-hover:text-amberLight transition-colors">Torque IQ</p>
+            <p class="font-mono text-[11px] text-textMuted mt-0.5">SIH 2026 • React, Leaflet, TypeScript</p>
+          </a>
+
+          <a href="#projects" data-search-item data-cat="projects" data-keywords="klu fresh ecommerce react vite grocery storefront localstorage vijayawada" class="search-result-card ds-project-card rounded-2xl p-3 block group">
+            <div class="project-thumb-frame rounded-xl border border-white/10 bg-obsidian mb-3 overflow-hidden">
+              <img src="assets/klu-fresh-preview.jpg" alt="KLU Fresh storefront preview" width="1024" height="476" onerror="this.style.display='none'" class="w-full h-auto block" />
+              <span class="font-mono text-[11px] text-amberLight/70 absolute pointer-events-none sr-only">KLU FRESH // REACT 18</span>
+            </div>
+            <p class="font-semibold text-sm text-textPrimary group-hover:text-amberLight transition-colors">KLU Fresh</p>
+            <p class="font-mono text-[11px] text-textMuted mt-0.5">React 18 • 38 Catalog Products</p>
+          </a>
+
+          <a href="#tech-stack" data-search-item data-cat="skills ai" data-keywords="python javascript java html css react git github agentic ai llm rag" class="search-result-card ds-card rounded-2xl p-4 flex flex-col justify-between min-h-[140px] group">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-amberLight">● Skills &amp; Stack</span>
+            <div>
+              <p class="font-semibold text-sm text-textPrimary group-hover:text-amberLight transition-colors">Technical Skills &amp; Path</p>
+              <p class="text-xs text-textMuted mt-1">Python, Java, JS, React, Git, Agentic AI</p>
+            </div>
+          </a>
+
+          <a href="#ai-interests" data-search-item data-cat="ai" data-keywords="agentic ai autonomous agents automation copilots machine learning deep learning rag" class="search-result-card ds-card rounded-2xl p-4 flex flex-col justify-between min-h-[140px] group">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-amberLight">● Active Study</span>
+            <div>
+              <p class="font-semibold text-sm text-textPrimary group-hover:text-amberLight transition-colors">AI Engineering Interests</p>
+              <p class="text-xs text-textMuted mt-1">Agents, RAG, Copilots, ML &amp; DL</p>
+            </div>
+          </a>
+
+          <a href="#education" data-search-item data-cat="education" data-keywords="kl university vaddeswaram vijayawada btech cse 2029 smart india hackathon" class="search-result-card ds-card rounded-2xl p-4 flex flex-col justify-between min-h-[140px] group">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-amberLight">● Education</span>
+            <div>
+              <p class="font-semibold text-sm text-textPrimary group-hover:text-amberLight transition-colors">KL University · B.Tech CSE '29</p>
+              <p class="text-xs text-textMuted mt-1">Agentic AI &amp; Automation · SIH 2026 Selection</p>
+            </div>
+          </a>
+
+          <a href="#contact" data-search-item data-cat="contact" data-keywords="email linkedin github discord contact connect summer 2027 internship" class="search-result-card ds-card rounded-2xl p-4 flex flex-col justify-between min-h-[140px] group">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-amberLight">● Connect</span>
+            <div>
+              <p class="font-semibold text-sm text-textPrimary group-hover:text-amberLight transition-colors">Contact &amp; Social Profiles</p>
+              <p class="text-xs text-textMuted mt-1">Email, LinkedIn, GitHub, Discord</p>
+            </div>
+          </a>
+        </div>
+
+        <p id="search-empty-state" class="hidden py-8 text-center font-mono text-sm text-textMuted">
+          No matching sections or projects found. Try "Torque", "React", "AI", or "KL University".
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fixed Left-Side Vertical Social Rail -->
+  <aside aria-label="Quick Social Links" class="hidden xl:flex fixed left-5 top-1/2 -translate-y-1/2 z-40 flex-col items-center gap-3.5">
+    <div class="w-px h-14 bg-gradient-to-b from-transparent via-amberAccent/55 to-amberLight/55"></div>
+    <a href="https://github.com/Tarunxd04" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" title="GitHub" class="p-2.5 rounded-full bg-surface/90 border border-white/10 text-textMuted hover:text-amberLight hover:border-amberAccent/70 transition-colors hover-target">
+      <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+    </a>
+    <a href="https://www.linkedin.com/in/nainavarapu-tarun-1aa66840a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" title="LinkedIn" class="p-2.5 rounded-full bg-surface/90 border border-white/10 text-textMuted hover:text-amberLight hover:border-amberAccent/70 transition-colors hover-target">
+      <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+    </a>
+    <a href="mailto:tarunnainavarapu0411@gmail.com" aria-label="Send Email" title="Email" class="p-2.5 rounded-full bg-surface/90 border border-white/10 text-textMuted hover:text-amberLight hover:border-amberAccent/70 transition-colors hover-target">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+    </a>
+    <a href="https://discord.com/users/723782442065854516" target="_blank" rel="noopener noreferrer" aria-label="Discord Profile" title="Discord" class="p-2.5 rounded-full bg-surface/90 border border-white/10 text-textMuted hover:text-amberLight hover:border-amberAccent/70 transition-colors hover-target">
+      <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+    </a>
+    <div class="w-px h-14 bg-gradient-to-t from-transparent via-amberLight/55 to-amberAccent/55"></div>
+  </aside>
+
+  <!-- =========================================================
+       3. HERO SECTION — PIXEL-FAITHFUL CONCEPT 1 + TRUE 3D PARALLAX STAGE
+  ========================================================== -->
+  <section id="hero" class="hero-amber-ambient relative min-h-screen w-full flex items-end overflow-hidden pt-20 pb-0">
+    <div aria-hidden="true" class="hero-subtle-grid pointer-events-none absolute inset-0"></div>
+
+    <div class="relative z-10 max-w-[1360px] mx-auto w-full px-5 sm:px-8 lg:px-14 xl:pl-20 grid grid-cols-1 lg:grid-cols-12 items-end gap-8 lg:gap-4">
+
+      <!-- Left Column (6 cols): Exact 4-Line Headline, Subtext, CTAs & Proof Strip -->
+      <div class="lg:col-span-6 text-center lg:text-left order-2 lg:order-1 pb-10 lg:pb-12 pt-4 lg:pt-8 space-y-6">
+        <div class="ds-eyebrow max-w-full">
+          <span class="w-2 h-2 rounded-full bg-amberAccent shrink-0 shadow-[0_0_10px_#FF7A1A]"></span>
+          <span class="leading-tight tracking-[0.14em]">NAINAVARAPU TARUN • B.TECH CSE '29 • KL UNIVERSITY</span>
+        </div>
+
+        <!-- Exact 4-line headline matching Concept 1 -->
+        <h1 class="hero-display-headline font-display font-extrabold italic uppercase leading-[0.98] tracking-tight text-textPrimary">
+          <span class="block sm:whitespace-nowrap">BUILDING <span class="text-amber-gradient hero-amber-glow">INTELLIGENT</span></span>
+          <span class="block text-amber-gradient hero-amber-glow">SOFTWARE.</span>
+          <span class="block">EXPLORING THE</span>
+          <span class="block text-amber-gradient hero-amber-glow">FUTURE OF AI.</span>
+        </h1>
+
+        <p class="text-sm sm:text-[15px] text-textMuted max-w-md mx-auto lg:mx-0 leading-relaxed">
+          Computer Science student specializing in Agentic AI, Automation &amp; Interactive Software Applications.
+        </p>
+
+        <!-- Primary CTA -->
+        <div class="pt-1 flex flex-wrap items-center justify-center lg:justify-start gap-3">
+          <a href="#projects" class="ds-btn-primary px-6 py-3 text-sm hover-target">
+            <span>Explore My Work</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column (6 cols): True Multi-Layer 3D Interactive Developer Avatar Stage -->
+      <div class="lg:col-span-6 flex flex-col items-center lg:items-end justify-end order-1 lg:order-2 self-end">
+        <div
+          id="hero-avatar-stage"
+          class="avatar-3d-viewport portrait-reveal relative w-full max-w-[580px] lg:max-w-[650px] h-[480px] sm:h-[580px] lg:h-[calc(100vh-76px)] lg:max-h-[700px] lg:min-h-[560px] flex items-end justify-center select-none"
+          aria-label="Interactive 3D Developer Avatar Stage — drag to rotate or move cursor to orbit"
+        >
+          <!-- LAYER 0 (Back): Warm Amber Volumetric Glow -->
+          <div aria-hidden="true" class="avatar-ambient-glow pointer-events-none absolute inset-6 rounded-full z-0"></div>
+
+          <!-- LAYER 0B (Back): Three.js WebGL Golden Orbital Energy Streams & Neural Constellation (NEVER crosses face) -->
+          <div id="hero-3d-orbit-canvas" aria-hidden="true" class="pointer-events-none absolute -inset-6 z-[5]"></div>
+
+          <!-- 3D Spatial Parallax Rig (Tilts & Orbits in True 3D Depth) -->
+          <div id="avatar-3d-rig" class="avatar-3d-rig relative z-10 w-full h-full flex items-end justify-center">
+
+            <!-- HOLO 1 (Top-Right, Back-Mid Depth): Glowing 3D Neural Brain -->
+            <div aria-hidden="true" class="holo-item holo-brain pointer-events-none absolute top-[9%] right-[4%] sm:right-[6%] w-[78px] sm:w-[92px] z-[12]">
+              <svg viewBox="0 0 120 96" fill="none" class="w-full h-auto drop-shadow-[0_0_16px_rgba(255,138,38,0.85)]">
+                <path d="M58 18C44 10 24 16 18 32C12 46 18 64 34 70C42 73 50 72 56 68C60 76 62 84 64 88M62 18C76 10 96 16 102 32C108 46 102 64 86 70C78 73 70 72 64 68" stroke="#FF9F43" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+                <path d="M26 36L46 28L58 42L40 56L26 36ZM46 28L62 22L78 30L64 46L58 42M78 30L94 40L84 58L64 46M40 56L56 66L72 62L84 58M34 50L58 42L72 62" stroke="#FFD08A" stroke-width="1.2" opacity="0.72"/>
+                <circle cx="26" cy="36" r="2.6" fill="#FFD08A"/>
+                <circle cx="46" cy="28" r="2.8" fill="#FF9F43"/>
+                <circle cx="62" cy="22" r="2.4" fill="#FFD08A"/>
+                <circle cx="78" cy="30" r="2.8" fill="#FF9F43"/>
+                <circle cx="94" cy="40" r="2.6" fill="#FFD08A"/>
+                <circle cx="58" cy="42" r="3" fill="#FFF3DC"/>
+                <circle cx="40" cy="56" r="2.6" fill="#FF9F43"/>
+                <circle cx="64" cy="46" r="2.6" fill="#FFD08A"/>
+                <circle cx="84" cy="58" r="2.6" fill="#FF9F43"/>
+                <circle cx="56" cy="66" r="2.4" fill="#FFD08A"/>
+                <circle cx="72" cy="62" r="2.4" fill="#FF9F43"/>
+              </svg>
+            </div>
+
+            <!-- HOLO 2 (Mid-Left, Mid-Back Depth): Floating Glassmorphism Code Window -->
+            <div aria-hidden="true" class="holo-item holo-code-left pointer-events-none absolute top-[35%] left-[4%] sm:left-[7%] w-[124px] sm:w-[144px] z-[12]">
+              <div class="holo-glass-window rounded-xl p-2.5">
+                <div class="flex items-center gap-1 mb-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#FF5F56]"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#FFBD2E]"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#27C93F]"></span>
+                </div>
+                <div class="space-y-1.5">
+                  <div class="h-1.5 w-14 rounded-full bg-amberLight/75"></div>
+                  <div class="h-1.5 w-24 rounded-full bg-white/30"></div>
+                  <div class="h-1.5 w-20 rounded-full bg-amberAccent/60 ml-3"></div>
+                  <div class="h-1.5 w-16 rounded-full bg-white/25 ml-3"></div>
+                  <div class="h-1.5 w-10 rounded-full bg-amberLight/50"></div>
+                </div>
+              </div>
+              <!-- Secondary overlapping frosted glass pane -->
+              <div class="holo-glass-window rounded-lg w-16 h-12 absolute -bottom-3 -right-4 opacity-80"></div>
+            </div>
+
+            <!-- LAYER 2 (Center Hero Subject): Spotless Full-Torso Transparent 3D Avatar -->
+            <div class="avatar-3d-core avatar-float-idle relative z-[20] w-[78%] sm:w-[76%] h-[96%] flex items-end justify-center pointer-events-none">
+              <picture class="w-full h-full flex items-end justify-center">
+                <source srcset="assets/tarun-avatar-3d.webp" type="image/webp" />
+                <img
+                  src="assets/tarun-avatar-3d.png"
+                  alt="High-Fidelity 3D Developer Avatar of Nainavarapu Tarun"
+                  width="867"
+                  height="1150"
+                  fetchpriority="high"
+                  decoding="async"
+                  draggable="false"
+                  class="hero-avatar-img w-full h-full object-contain object-bottom"
+                />
+              </picture>
+            </div>
+
+            <!-- HOLO 3 (Lower-Left Above Open Palm, Foreground 3D Depth): Glowing Geometric Neural Cube -->
+            <div aria-hidden="true" class="holo-item holo-palm-cube pointer-events-none absolute bottom-[27%] left-[8%] sm:left-[11%] w-[78px] sm:w-[90px] z-[30]">
+              <svg viewBox="0 0 110 110" fill="none" class="w-full h-auto animate-spin-slow drop-shadow-[0_0_18px_rgba(255,140,40,0.95)]">
+                <polygon points="55,12 92,33 92,77 55,98 18,77 18,33" stroke="#FF9F43" stroke-width="1.8" fill="rgba(255,122,26,0.06)"/>
+                <line x1="55" y1="12" x2="55" y2="98" stroke="#FFD08A" stroke-width="1.2" opacity="0.8"/>
+                <line x1="18" y1="33" x2="92" y2="77" stroke="#FFD08A" stroke-width="1.2" opacity="0.8"/>
+                <line x1="92" y1="33" x2="18" y2="77" stroke="#FFD08A" stroke-width="1.2" opacity="0.8"/>
+                <polygon points="55,28 77,41 77,69 55,82 33,69 33,41" stroke="#FF7A1A" stroke-width="1.2" opacity="0.75"/>
+                <circle cx="55" cy="55" r="10" fill="url(#coreGlow)"/>
+                <circle cx="55" cy="12" r="4" fill="#FFD08A"/>
+                <circle cx="92" cy="33" r="4" fill="#FF9F43"/>
+                <circle cx="92" cy="77" r="4" fill="#FFD08A"/>
+                <circle cx="55" cy="98" r="4" fill="#FF9F43"/>
+                <circle cx="18" cy="77" r="4" fill="#FFD08A"/>
+                <circle cx="18" cy="33" r="4" fill="#FF9F43"/>
+                <defs>
+                  <radialGradient id="coreGlow" cx="0.5" cy="0.5" r="0.5">
+                    <stop offset="0%" stop-color="#FFF5E0"/>
+                    <stop offset="55%" stop-color="#FF9F43"/>
+                    <stop offset="100%" stop-color="#FF7A1A" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+              </svg>
+            </div>
+
+            <!-- HOLO 4 (Mid-Right, Foreground 3D Depth): Glowing </> Glass Orb -->
+            <div aria-hidden="true" class="holo-item holo-code-orb pointer-events-none absolute top-[43%] right-[4%] sm:right-[7%] w-14 h-14 sm:w-16 sm:h-16 rounded-full flex items-center justify-center z-[30]">
+              <span class="font-mono font-bold text-base sm:text-lg text-[#FFD79E] drop-shadow-[0_0_10px_rgba(255,159,67,0.95)]">&lt;/&gt;</span>
+            </div>
+
+            <!-- HOLO 5 (Bottom-Right, Foreground 3D Depth): Tilted Glassmorphism Code Card -->
+            <div aria-hidden="true" class="holo-item holo-code-right pointer-events-none absolute bottom-[15%] right-[1%] sm:right-[2%] w-[118px] sm:w-[138px] z-[30]">
+              <div class="holo-glass-window rounded-xl p-2.5 -rotate-6">
+                <div class="flex items-center gap-1 mb-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#FF5F56]"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#FFBD2E]"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#27C93F]"></span>
+                </div>
+                <div class="space-y-1.5">
+                  <div class="h-1.5 w-16 rounded-full bg-amberLight/80"></div>
+                  <div class="h-1.5 w-24 rounded-full bg-white/35"></div>
+                  <div class="h-1.5 w-20 rounded-full bg-amberAccent/65 ml-2"></div>
+                  <div class="h-1.5 w-14 rounded-full bg-white/30 ml-2"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Subtle Foreground Golden Light Streak Sweeping Across Chest (Never over face) -->
+            <svg aria-hidden="true" viewBox="0 0 600 220" fill="none" class="pointer-events-none absolute bottom-[14%] inset-x-0 w-full z-[25] opacity-75">
+              <path d="M30 175 C 180 185, 380 135, 575 35" stroke="url(#streakGrad)" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M70 190 C 210 195, 405 150, 560 65" stroke="url(#streakGradSoft)" stroke-width="1" stroke-linecap="round"/>
+              <circle cx="182" cy="176" r="2.6" fill="#FFE6B8"/>
+              <circle cx="318" cy="144" r="3" fill="#FFD08A"/>
+              <circle cx="445" cy="96" r="2.4" fill="#FFE6B8"/>
+              <defs>
+                <linearGradient id="streakGrad" x1="30" y1="175" x2="575" y2="35" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FF7A1A" stop-opacity="0"/>
+                  <stop offset="30%" stop-color="#FF9F43" stop-opacity="0.75"/>
+                  <stop offset="70%" stop-color="#FFE6B8" stop-opacity="0.95"/>
+                  <stop offset="100%" stop-color="#FF7A1A" stop-opacity="0"/>
+                </linearGradient>
+                <linearGradient id="streakGradSoft" x1="70" y1="190" x2="560" y2="65" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FF7A1A" stop-opacity="0"/>
+                  <stop offset="50%" stop-color="#FF9F43" stop-opacity="0.5"/>
+                  <stop offset="100%" stop-color="#FF7A1A" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       MAIN LANDMARK
+  ========================================================== -->
+  <main id="main-content">
+
+    <!-- 4. ABOUT ME -->
+    <section id="about" class="reveal-section py-24 lg:py-32 px-4 sm:px-6 lg:px-8 max-w-[1280px] mx-auto border-t border-white/[0.08]">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div class="lg:col-span-5 space-y-4 reveal-section-header">
+          <span class="ds-eyebrow">● 01. About Me</span>
+          <h2 class="font-display font-extrabold uppercase text-3xl sm:text-5xl leading-[1.0] tracking-tight text-textPrimary">
+            Building Foundations, <em class="italic text-amber-gradient">Exploring</em> AI
+          </h2>
+          <p class="text-sm text-textMuted pt-1 max-w-sm leading-relaxed">
+            Strengthening core Computer Science fundamentals while building practical software and studying Agentic AI systems.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 space-y-6">
+          <div class="ds-card rounded-2xl p-6 sm:p-8 space-y-4 text-zinc-300 text-base leading-relaxed reveal-stagger-item">
+            <p>
+              I'm a Computer Science student specializing in <strong class="text-textPrimary font-semibold">Agentic AI and Automation</strong>, interested in the intersection of software engineering and artificial intelligence.
+            </p>
+            <p>
+              I enjoy understanding how technologies work internally, breaking complex problems into manageable components, and exploring different approaches to building practical applications.
+            </p>
+            <p>
+              Currently, I'm strengthening my programming and problem-solving foundations while exploring <span class="text-amberLight">AI Engineering</span>, <span class="text-amberLight">Agentic AI</span>, <span class="text-amberLight">Machine Learning</span>, and modern software development.
+            </p>
+            <p>
+              My goal is to become an engineer capable of designing and building intelligent applications that solve real-world problems.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 reveal-stagger-item">
+            <div class="ds-card rounded-2xl p-5 space-y-2">
+              <span class="font-mono text-[11px] uppercase tracking-widest text-amberLight">● Track 01</span>
+              <p class="font-display font-bold text-base text-textPrimary">Software Development</p>
+              <p class="text-xs text-textMuted leading-relaxed">Clean code, modular architecture, and interactive web applications.</p>
+            </div>
+            <div class="ds-card rounded-2xl p-5 space-y-2">
+              <span class="font-mono text-[11px] uppercase tracking-widest text-amberLight">● Track 02</span>
+              <p class="font-display font-bold text-base text-textPrimary">AI Engineering</p>
+              <p class="text-xs text-textMuted leading-relaxed">LLMs, RAG concepts, and practical AI-assisted workflows.</p>
+            </div>
+            <div class="ds-card rounded-2xl p-5 space-y-2">
+              <span class="font-mono text-[11px] uppercase tracking-widest text-amberLight">● Track 03</span>
+              <p class="font-display font-bold text-base text-textPrimary">Agentic AI &amp; ML</p>
+              <p class="text-xs text-textMuted leading-relaxed">Autonomous agents, automation, and ML/DL fundamentals.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROJECT SHOWCASE -->
+    <section id="projects" class="reveal-section py-24 lg:py-32 px-4 sm:px-6 lg:px-8 max-w-[1280px] mx-auto border-t border-white/[0.08]">
+      <div class="mb-8 space-y-6 reveal-section-header">
+        <div class="space-y-4">
+          <span class="ds-eyebrow">● 02. Selected Work</span>
+          <h2 class="font-display font-extrabold uppercase text-3xl sm:text-5xl leading-[1.0] tracking-tight text-textPrimary">
+            Project <em class="italic text-amber-gradient">Showcase</em>
+          </h2>
+        </div>
+
+        <div role="tablist" aria-label="Filter projects by category" class="flex items-center gap-2.5 overflow-x-auto no-scrollbar pb-1">
+          <button type="button" role="tab" aria-selected="true" data-project-filter="all" class="ds-chip project-filter-chip is-active">All</button>
+          <button type="button" role="tab" aria-selected="false" data-project-filter="featured" class="ds-chip project-filter-chip">Featured</button>
+          <button type="button" role="tab" aria-selected="false" data-project-filter="web-apps" class="ds-chip project-filter-chip">Web Apps</button>
+          <button type="button" role="tab" aria-selected="false" data-project-filter="hackathon" class="ds-chip project-filter-chip">Hackathon</button>
+        </div>
+      </div>
+
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article data-project-card data-categories="all featured web-apps hackathon" class="ds-project-card reveal-stagger-item rounded-2xl p-4 sm:p-5 flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            <a href="https://torque-iq.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Torque IQ Live Demo" class="project-thumb-frame block rounded-xl border border-white/10 bg-[#101010] overflow-hidden">
+              <img src="assets/torque-iq-preview.jpg" alt="Torque IQ maritime voyage intelligence interface" width="1024" height="478" loading="lazy" decoding="async" class="w-full h-auto block" />
+            </a>
+            <div class="space-y-2">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-display font-bold text-xl text-textPrimary">Torque IQ</h3>
+                <div class="flex items-center gap-2 shrink-0">
+                  <span class="px-2.5 py-0.5 rounded-full bg-black/75 border border-amberAccent/40 font-mono text-[10px] text-amberLight">SIH 2026</span>
+                  <span class="font-mono text-xs text-amberAccent">01</span>
+                </div>
+              </div>
+              <p class="font-mono text-[11px] text-amberLight leading-relaxed">Problem: Maritime voyage planning and fleet operational visibility lack unified interactive route and telemetry visualization.</p>
+              <p class="text-sm text-textMuted leading-relaxed">Maritime voyage optimization and fleet intelligence web application delivering interactive dashboards, geographic route visualization, and data-driven vessel insights for Smart India Hackathon 2026.</p>
+            </div>
+            <div class="grid grid-cols-2 gap-3 pt-2 border-t border-white/[0.08] text-xs">
+              <div>
+                <h4 class="font-mono text-[10px] uppercase tracking-wider text-amberLight mb-1">Capabilities</h4>
+                <ul class="space-y-1 text-zinc-300">
+                  <li>Fleet Dashboard</li>
+                  <li>Leaflet Route Map</li>
+                  <li>Voyage Insights</li>
+                  <li>Simulator UI</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="font-mono text-[10px] uppercase tracking-wider text-textPrimary mb-1">Contributions</h4>
+                <ul class="space-y-1 text-zinc-300">
+                  <li>UI/UX Design</li>
+                  <li>React &amp; TS UI</li>
+                  <li>Map Integration</li>
+                  <li>Interactive Flow</li>
+                </ul>
+              </div>
+            </div>
+            <p class="text-[11px] font-mono text-emerald-300 bg-emerald-500/10 border border-emerald-500/25 rounded-xl px-3 py-2 leading-relaxed">
+              Outcome: Selected by KL University for the Smart India Hackathon (SIH) 2026 nomination process following internal hackathon participation.
+            </p>
+          </div>
+          <div class="space-y-4 pt-2">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="ds-tag">React</span>
+              <span class="ds-tag">TypeScript</span>
+              <span class="ds-tag">Vite</span>
+              <span class="ds-tag">Tailwind CSS</span>
+              <span class="ds-tag">Leaflet</span>
+              <span class="ds-tag">Recharts</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <a href="https://torque-iq.vercel.app/" target="_blank" rel="noopener noreferrer" class="ds-btn-primary px-4 py-2 text-xs hover-target">
+                <span>Live Demo</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7m0 0v7m0-7L10 14M5 5H3v16h16v-2"/></svg>
+              </a>
+              <a href="https://github.com/Tarunxd04/TorqueIQ" target="_blank" rel="noopener noreferrer" class="ds-btn-secondary px-4 py-2 text-xs hover-target">
+                <span>GitHub</span>
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article data-project-card data-categories="all featured web-apps" class="ds-project-card reveal-stagger-item rounded-2xl p-4 sm:p-5 flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            <a href="https://klu-fresh.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open KLU Fresh Live Demo" class="project-thumb-frame block rounded-xl border border-white/10 bg-[#101010] overflow-hidden">
+              <img src="assets/klu-fresh-preview.jpg" alt="KLU Fresh storefront interface" width="1024" height="476" loading="lazy" decoding="async" class="w-full h-auto block" />
+            </a>
+            <div class="space-y-2">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-display font-bold text-xl text-textPrimary">KLU Fresh</h3>
+                <div class="flex items-center gap-2 shrink-0">
+                  <span class="px-2.5 py-0.5 rounded-full bg-black/75 border border-amberAccent/40 font-mono text-[10px] text-amberLight">University Web Project</span>
+                  <span class="font-mono text-xs text-amberAccent">02</span>
+                </div>
+              </div>
+              <p class="font-mono text-[11px] text-amberLight leading-relaxed">Problem: Campus grocery ordering requires fast category browsing, persistent cart state, and order tracking without backend overhead.</p>
+              <p class="text-sm text-textMuted leading-relaxed">Responsive React + Vite grocery storefront tailored for KL University and Vijayawada delivery, migrated from vanilla HTML/CSS/JS with client-side LocalStorage persistence and an admin management workspace.</p>
+            </div>
+            <div class="grid grid-cols-2 gap-3 pt-2 border-t border-white/[0.08] text-xs">
+              <div>
+                <h4 class="font-mono text-[10px] uppercase tracking-wider text-amberLight mb-1">Functionality</h4>
+                <ul class="space-y-1 text-zinc-300">
+                  <li>Search &amp; Sort</li>
+                  <li>Cart &amp; Wishlist</li>
+                  <li>4-Step Order Track</li>
+                  <li>Admin Catalog UI</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="font-mono text-[10px] uppercase tracking-wider text-textPrimary mb-1">Contributions</h4>
+                <ul class="space-y-1 text-zinc-300">
+                  <li>Responsive Design</li>
+                  <li>React 18 Structure</li>
+                  <li>Router &amp; Context</li>
+                  <li>LocalStorage Flow</li>
+                </ul>
+              </div>
+            </div>
+            <p class="text-[11px] font-mono text-amberLight bg-amberAccent/10 border border-amberAccent/25 rounded-xl px-3 py-2 leading-relaxed">
+              Scope Delivered: Supports 38 catalog products across 7 categories with client-side storefront, checkout, and admin routes.
+            </p>
+          </div>
+          <div class="space-y-4 pt-2">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="ds-tag">React 18</span>
+              <span class="ds-tag">JavaScript</span>
+              <span class="ds-tag">Vite</span>
+              <span class="ds-tag">React Router DOM</span>
+              <span class="ds-tag">Context API</span>
+              <span class="ds-tag">LocalStorage</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <a href="https://klu-fresh.vercel.app/" target="_blank" rel="noopener noreferrer" class="ds-btn-primary px-4 py-2 text-xs hover-target">
+                <span>Live Demo</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7m0 0v7m0-7L10 14M5 5H3v16h16v-2"/></svg>
+              </a>
+              <a href="https://github.com/Tarunxd04/KLU-Fresh" target="_blank" rel="noopener noreferrer" class="ds-btn-secondary px-4 py-2 text-xs hover-target">
+                <span>GitHub</span>
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 6. ENGINEERING MINDSET -->
+    <section id="mindset" class="reveal-section py-24 lg:py-32 px-4 sm:px-6 lg:px-8 max-w-[1280px] mx-auto border-t border-white/[0.08]">
+      <div class="mb-12 space-y-4 reveal-section-header max-w-3xl">
+        <span class="ds-eyebrow">● 03. Engineering Mindset</span>
+        <h2 class="font-display font-extrabold uppercase text-3xl sm:text-5xl leading-[1.0] tracking-tight text-textPrimary">
+          How I Think &amp; <em class="italic text-amber-gradient">Approach</em> Problems
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-12">
+        <div class="lg:col-span-5 reveal-stagger-item">
+          <div class="ds-card rounded-2xl p-6 sm:p-8 border-l-4 border-l-amberAccent space-y-4">
+            <span class="font-display text-4xl leading-none text-amberAccent select-none" aria-hidden="true">“</span>
+            <p class="font-display font-semibold text-lg sm:text-xl text-textPrimary leading-snug">
+              I believe good engineering starts with understanding the problem. I enjoy exploring how systems work, experimenting with emerging technologies, and building solutions that balance functionality, maintainability, and performance.
+            </p>
+            <p class="font-mono text-xs uppercase tracking-wider text-textMuted pt-1">
+              — Core Engineering Principles
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4 reveal-stagger-item">
+          <div class="ds-card rounded-2xl p-5 flex items-start gap-3">
+            <span class="font-mono text-xs font-bold text-amberAccent pt-0.5">01</span>
+            <div>
+              <h3 class="font-display font-bold text-sm text-textPrimary">Problem-Solving Mindset</h3>
+              <p class="text-xs text-textMuted mt-1 leading-relaxed">Breaking ambiguous problems into clear, testable steps before writing code.</p>
+            </div>
+          </div>
+          <div class="ds-card rounded-2xl p-5 flex items-start gap-3">
+            <span class="font-mono text-xs font-bold text-amberLight pt-0.5">02</span>
+            <div>
+              <h3 class="font-display font-bold text-sm text-textPrimary">Internal System Curiosity</h3>
+              <p class="text-xs text-textMuted mt-1 leading-relaxed">Understanding how tools, frameworks, and models behave beneath the surface.</p>
+            </div>
+          </div>
+          <div class="ds-card rounded-2xl p-5 flex items-start gap-3">
+            <span class="font-mono text-xs font-bold text-amberAccent pt-0.5">03</span>
+            <div>
+              <h3 class="font-display font-bold text-sm text-textPrimary">Research-Driven Development</h3>
+              <p class="text-xs text-textMuted mt-1 leading-relaxed">Reading documentation, evaluating trade-offs, and validating assumptions.</p>
+            </div>
+          </div>
+          <div class="ds-card rounded-2xl p-5 flex items-start gap-3">
+            <span class="font-mono text-xs font-bold text-amberLight pt-0.5">04</span>
+            <div>
+              <h3 class="font-display font-bold text-sm text-textPrimary">Modular Thinking</h3>
+              <p class="text-xs text-textMuted mt-1 leading-relaxed">Structuring interfaces and logic into clean, reusable components.</p>
+            </div>
+          </div>
+          <div class="ds-card rounded-2xl p-5 flex items-start gap-3">
+            <span class="font-mono text-xs font-bold text-amberAccent pt-0.5">05</span>
+            <div>
+              <h3 class="font-display font-bold text-sm text-textPrimary">Technology Experimentation</h3>
+              <p class="text-xs text-textMuted mt-1 leading-relaxed">Prototyping with new frameworks and AI concepts through hands-on builds.</p>
+            </div>
+          </div>
+          <div class="ds-card rounded-2xl p-5 flex items-start gap-3">
+            <span class="font-mono text-xs font-bold text-amberLight pt-0.5">06</span>
+            <div>
+              <h3 class="font-display font-bold text-sm text-textPrimary">Scalable &amp; Maintainable Focus</h3>
+              <p class="text-xs text-textMuted mt-1 leading-relaxed">Aiming for readable codebases that stay easy to extend and debug.</p>
+            </div>
+          </div>
+          <div class="ds-card rounded-2xl p-5 flex items-start gap-3 sm:col-span-2">
+            <span class="font-mono text-xs font-bold text-amberAccent pt-0.5">07</span>
+            <div>
+              <h3 class="font-display font-bold text-sm text-textPrimary">AI-Assisted Development with Independent Understanding</h3>
+              <p class="text-xs text-textMuted mt-1 leading-relaxed">Using AI tools to accelerate iteration while ensuring I personally understand, verify, and own every line of logic.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="what-i-do" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="ds-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-6 reveal-stagger-item">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="ds-eyebrow">● Focus 01</span>
+              <div class="w-10 h-10 rounded-xl bg-amberAccent/10 border border-amberAccent/30 flex items-center justify-center text-amberLight">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+              </div>
+            </div>
+            <h3 class="font-display font-bold uppercase text-xl text-textPrimary">Software Foundations</h3>
+            <p class="text-sm text-textMuted leading-relaxed">
+              Building core programming fluency, data structures, and problem-solving discipline across Python, Java, and JavaScript.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-3 border-t border-white/10">
+            <span class="ds-tag">Python</span>
+            <span class="ds-tag">Java</span>
+            <span class="ds-tag">JavaScript</span>
+            <span class="ds-tag">Git &amp; GitHub</span>
+          </div>
+        </div>
+
+        <div class="ds-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-6 reveal-stagger-item">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="ds-eyebrow">● Focus 02</span>
+              <div class="w-10 h-10 rounded-xl bg-amberAccent/10 border border-amberAccent/30 flex items-center justify-center text-amberLight">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+              </div>
+            </div>
+            <h3 class="font-display font-bold uppercase text-xl text-textPrimary">Agentic AI &amp; Automation</h3>
+            <p class="text-sm text-textMuted leading-relaxed">
+              Actively studying AI Engineering, LLMs, RAG, and Agentic AI patterns to understand how autonomous workflows solve real tasks.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-3 border-t border-white/10">
+            <span class="ds-tag">Agentic AI</span>
+            <span class="ds-tag">LLMs</span>
+            <span class="ds-tag">RAG</span>
+            <span class="ds-tag">ML &amp; DL</span>
+          </div>
+        </div>
+
+        <div class="ds-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-6 reveal-stagger-item">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="ds-eyebrow">● Focus 03</span>
+              <div class="w-10 h-10 rounded-xl bg-amberAccent/10 border border-amberAccent/30 flex items-center justify-center text-amberLight">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </div>
+            </div>
+            <h3 class="font-display font-bold uppercase text-xl text-textPrimary">Full Stack Application Development</h3>
+            <p class="text-sm text-textMuted leading-relaxed">
+              Building end-to-end web applications by connecting responsive React interfaces with API integrations, routing, state management, and persistent data workflows.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-3 border-t border-white/10">
+            <span class="ds-tag">React</span>
+            <span class="ds-tag">APIs &amp; Routing</span>
+            <span class="ds-tag">State &amp; Storage</span>
+            <span class="ds-tag">Responsive UI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. TECHNICAL SKILLS & 3D TECH SPHERES -->
+    <section id="tech-stack" class="reveal-section pt-24 lg:pt-32 pb-12 overflow-hidden border-t border-white/[0.08]">
+      <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 reveal-section-header">
+          <div class="space-y-4">
+            <span class="ds-eyebrow">● 04. Technical Skills</span>
+            <h2 class="font-display font-extrabold uppercase text-3xl sm:text-5xl leading-[1.0] tracking-tight text-textPrimary">
+              Skills &amp; <em class="italic text-amber-gradient">Learning Path</em>
+            </h2>
+          </div>
+
+          <div class="flex flex-wrap gap-2 font-mono text-[11px]">
+            <span class="ds-tag border-emerald-500/35 text-emerald-300">Currently Using</span>
+            <span class="ds-tag border-amberAccent/35 text-amberLight">Foundational Knowledge</span>
+            <span class="ds-tag border-white/20 text-textPrimary">Currently Learning</span>
+            <span class="ds-tag">Exploring</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 reveal-stagger-item">
+          <div class="ds-card rounded-2xl p-6 space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="font-display font-bold uppercase text-lg text-textPrimary">Programming</h3>
+              <span class="font-mono text-xs text-amberLight">Core Languages</span>
+            </div>
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between px-4 py-3 rounded-xl bg-surfaceRaised/70 border border-white/[0.06]">
+                <span class="font-medium text-sm text-textPrimary">Python</span>
+                <span class="ds-tag border-emerald-500/30 text-emerald-300">Currently Using</span>
+              </div>
+              <div class="flex items-center justify-between px-4 py-3 rounded-xl bg-surfaceRaised/70 border border-white/[0.06]">
+                <span class="font-medium text-sm text-textPrimary">JavaScript</span>
+                <span class="ds-tag border-emerald-500/30 text-emerald-300">Currently Using</span>
+              </div>
+              <div class="flex items-center justify-between px-4 py-3 rounded-xl bg-surfaceRaised/70 border border-white/[0.06]">
+                <span class="font-medium text-sm text-textPrimary">Java</span>
+                <span class="ds-tag border-amberAccent/35 text-amberLight">Foundational Knowledge</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="ds-card rounded-2xl p-6 space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="font-display font-bold uppercase text-lg text-textPrimary">Frontend</h3>
+              <span class="font-mono text-xs text-amberLight">UI &amp; Web Apps</span>
+            </div>
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between px-4 py-3 rounded-xl bg-surfaceRaised/70 border border-white/[0.06]">
+                <span class="font-medium text-sm text-textPrimary">HTML</span>
+                <span class="ds-tag border-emerald-500/30 text-emerald-300">Currently Using</span>
+              </div>
+              <div class="flex items-center justify-between px-4 py-3 rounded-xl bg-surfaceRaised/70 border border-white/[0.06]">
+                <span class="font-medium text-sm text-textPrimary">CSS</span>
+                <span class="ds-tag border-emerald-500/30 text-emerald-300">Currently Using</span>
+              </div>
+              <div class="flex items-center justify-between px-4 py-3 rounded-xl bg-surfaceRaised/70 border border-white/[0.06]">
+                <span class="font-medium text-sm text-textPrimary">React</span>
+                <span class="ds-tag border-emerald-500/30 text-emerald-300">Currently Using</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="ds-card rounded-2xl p-6 space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="font-display font-bold uppercase text-lg text-textPrimary">Development Tools</h3>
+              <span class="font-mono text-xs text-amberLight">Version Control</span>
+            </div>
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between px-4 py-3 rounded-xl bg-surfaceRaised/70 border border-white/[0.06]">
+                <span class="font-medium text-sm text-textPrimary">Git</span>
+                <span class="ds-tag border-emerald-500/30 text-emerald-300">Currently Using</span>
+              </div>
+              <div class="flex items-center justify-between px-4 py-3 rounded-xl bg-surfaceRaised/70 border border-white/[0.06]">
+                <span class="font-medium text-sm text-textPrimary">GitHub</span>
+                <span class="ds-tag border-emerald-500/30 text-emerald-300">Currently Using</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="ds-card rounded-2xl p-6 space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="font-display font-bold uppercase text-lg text-textPrimary">Current Learning &amp; Exploration</h3>
+              <span class="font-mono text-xs text-amberLight">AI Specialization</span>
+            </div>
+            <div class="flex flex-wrap gap-2.5">
+              <span class="ds-tag px-3.5 py-2 border-amberAccent/35 text-textPrimary">Agentic AI <span class="text-amberLight ml-1.5">• Learning</span></span>
+              <span class="ds-tag px-3.5 py-2 border-amberAccent/35 text-textPrimary">AI Engineering <span class="text-amberLight ml-1.5">• Learning</span></span>
+              <span class="ds-tag px-3.5 py-2">AI-powered Automation <span class="text-textMuted ml-1.5">• Exploring</span></span>
+              <span class="ds-tag px-3.5 py-2 border-amberAccent/35 text-textPrimary">Large Language Models <span class="text-amberLight ml-1.5">• Learning</span></span>
+              <span class="ds-tag px-3.5 py-2">Retrieval-Augmented Generation <span class="text-textMuted ml-1.5">• Exploring</span></span>
+              <span class="ds-tag px-3.5 py-2 border-amberAccent/35 text-textPrimary">Machine Learning <span class="text-amberLight ml-1.5">• Learning</span></span>
+              <span class="ds-tag px-3.5 py-2">Deep Learning <span class="text-textMuted ml-1.5">• Exploring</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 mt-14 mb-2 flex items-center justify-between relative z-20">
+        <span class="font-mono text-xs uppercase tracking-[0.2em] text-textMuted">● Interactive Tech Universe</span>
+        <span class="font-mono text-xs text-textMuted">Move cursor or click to bounce spheres</span>
+      </div>
+      <div id="tech-spheres-wrapper" class="reveal-stagger-item relative w-full h-[400px] sm:h-[480px] flex items-center justify-center overflow-hidden border-b border-white/[0.08]">
+        <div aria-hidden="true" class="absolute inset-0 flex items-center justify-center pointer-events-none select-none z-0 overflow-hidden">
+          <span class="font-display font-extrabold uppercase text-[14vw] sm:text-[11vw] leading-none tracking-tighter text-white/[0.03] whitespace-nowrap">
+            MY TECHSTACK
+          </span>
+        </div>
+        <div id="tech-spheres-canvas" class="relative z-10 w-full h-full"></div>
+      </div>
+    </section>
+
+    <!-- 8. AI ENGINEERING INTERESTS -->
+    <section id="ai-interests" class="reveal-section py-24 lg:py-32 px-4 sm:px-6 lg:px-8 max-w-[1280px] mx-auto">
+      <div class="mb-12 space-y-4 reveal-section-header max-w-3xl">
+        <span class="ds-eyebrow">● 05. AI Engineering Interests</span>
+        <h2 class="font-display font-extrabold uppercase text-3xl sm:text-5xl leading-[1.0] tracking-tight text-textPrimary">
+          Areas Of <em class="italic text-amber-gradient">Active Study</em>
+        </h2>
+        <p class="text-sm sm:text-base text-textMuted">
+          Key domains I am actively researching, learning, and experimenting with as part of my Computer Science journey.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 reveal-stagger-item">
+        <div class="ds-card rounded-2xl p-6 space-y-3">
+          <span class="font-mono text-xs uppercase tracking-wider text-amberLight">01 // Agentic Systems</span>
+          <h3 class="font-display font-bold text-xl text-textPrimary">Agentic AI &amp; Autonomous Agents</h3>
+          <p class="text-sm text-textMuted leading-relaxed">Studying how AI agents plan multi-step tasks, invoke external tools, maintain context, and reason through complex workflows.</p>
+        </div>
+        <div class="ds-card rounded-2xl p-6 space-y-3">
+          <span class="font-mono text-xs uppercase tracking-wider text-amberLight">02 // Workflow Design</span>
+          <h3 class="font-display font-bold text-xl text-textPrimary">AI-Powered Automation</h3>
+          <p class="text-sm text-textMuted leading-relaxed">Exploring how scripts, APIs, and language models can automate repetitive digital workflows and improve everyday developer productivity.</p>
+        </div>
+        <div class="ds-card rounded-2xl p-6 space-y-3">
+          <span class="font-mono text-xs uppercase tracking-wider text-amberLight">03 // Human-AI UX</span>
+          <h3 class="font-display font-bold text-xl text-textPrimary">AI Assistants &amp; Copilots</h3>
+          <p class="text-sm text-textMuted leading-relaxed">Investigating how conversational interfaces and domain-focused copilots assist users with structured guidance and decision-making.</p>
+        </div>
+        <div class="ds-card rounded-2xl p-6 space-y-3">
+          <span class="font-mono text-xs uppercase tracking-wider text-amberLight">04 // Model Fundamentals</span>
+          <h3 class="font-display font-bold text-xl text-textPrimary">Machine Learning &amp; Deep Learning</h3>
+          <p class="text-sm text-textMuted leading-relaxed">Building intuition around supervised learning, neural networks, optimization, and how modern model architectures learn representations.</p>
+        </div>
+        <div class="ds-card rounded-2xl p-6 space-y-3">
+          <span class="font-mono text-xs uppercase tracking-wider text-amberLight">05 // Knowledge Grounding</span>
+          <h3 class="font-display font-bold text-xl text-textPrimary">Retrieval-Augmented Generation</h3>
+          <p class="text-sm text-textMuted leading-relaxed">Learning how embeddings, vector search, and document retrieval ground LLM outputs in accurate, verifiable source context.</p>
+        </div>
+        <div class="ds-card rounded-2xl p-6 space-y-3">
+          <span class="font-mono text-xs uppercase tracking-wider text-amberLight">06 // Applied Engineering</span>
+          <h3 class="font-display font-bold text-xl text-textPrimary">Intelligent Software Applications</h3>
+          <p class="text-sm text-textMuted leading-relaxed">Combining clean frontend interfaces, reliable software engineering practices, and AI capabilities into practical user-facing tools.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. EDUCATION & TIMELINE -->
+    <section id="education" class="reveal-section py-24 lg:py-32 px-4 sm:px-6 lg:px-8 max-w-[1160px] mx-auto border-t border-white/[0.08]">
+      <div class="text-center mb-16 space-y-4 reveal-section-header">
+        <span class="ds-eyebrow">● 06. Academic Journey</span>
+        <h2 class="font-display font-extrabold uppercase text-3xl sm:text-5xl leading-[1.0] tracking-tight text-textPrimary">
+          Education &amp; <em class="italic text-amber-gradient">Milestones</em>
+        </h2>
+      </div>
+
+      <div id="timeline-container" class="relative">
+        <div aria-hidden="true" class="hidden md:block absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-[2px] bg-white/10"></div>
+        <div id="timeline-progress-spine" aria-hidden="true" class="hidden md:block absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-[2px] origin-top scale-y-0 bg-gradient-to-b from-amberAccent to-amberLight shadow-[0_0_16px_rgba(255,122,26,0.75)]"></div>
+
+        <div class="space-y-12 md:space-y-16">
+          <div class="relative grid grid-cols-1 md:grid-cols-12 items-center gap-6 reveal-stagger-item">
+            <div class="md:col-span-5 md:text-right space-y-1">
+              <span class="ds-tag border-amberAccent/35 text-amberLight">Expected Graduation: 2029</span>
+              <h3 class="font-display font-bold text-xl sm:text-2xl text-textPrimary pt-2">Bachelor of Technology — Computer Science and Engineering</h3>
+              <p class="font-mono text-xs text-textMuted">Specialization: Agentic AI and Automation</p>
+            </div>
+            <div class="hidden md:flex md:col-span-2 justify-center">
+              <div class="timeline-node-dot w-5 h-5 rounded-full bg-obsidian border-2 border-amberAccent"></div>
+            </div>
+            <div class="md:col-span-5">
+              <div class="ds-card rounded-2xl p-6">
+                <h4 class="font-semibold text-lg text-textPrimary">KL University</h4>
+                <p class="font-mono text-xs text-amberLight mt-1">Vaddeswaram, Vijayawada</p>
+                <p class="text-sm text-textMuted mt-2">Building core Computer Science and software engineering foundations while specializing in Agentic AI and Automation.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative grid grid-cols-1 md:grid-cols-12 items-center gap-6 reveal-stagger-item">
+            <div class="md:col-span-5 md:text-right order-2 md:order-1">
+              <div class="ds-card rounded-2xl p-6">
+                <h4 class="font-semibold text-lg text-textPrimary">Sri Sarada Junior College</h4>
+                <p class="text-sm text-textMuted mt-2">Completed Intermediate education in Mathematics, Physics, and Chemistry (MPC), strengthening analytical problem-solving skills.</p>
+              </div>
+            </div>
+            <div class="hidden md:flex md:col-span-2 justify-center order-2">
+              <div class="timeline-node-dot w-5 h-5 rounded-full bg-obsidian border-2 border-amberAccent"></div>
+            </div>
+            <div class="md:col-span-5 order-1 md:order-3 space-y-1">
+              <span class="ds-tag border-amberAccent/35 text-amberLight">2023 – 2025</span>
+              <h3 class="font-display font-bold text-xl sm:text-2xl text-textPrimary pt-2">Intermediate MPC</h3>
+              <p class="font-mono text-xs text-textMuted">Mathematics, Physics &amp; Chemistry</p>
+            </div>
+          </div>
+
+          <div class="relative grid grid-cols-1 md:grid-cols-12 items-center gap-6 reveal-stagger-item">
+            <div class="md:col-span-5 md:text-right space-y-1">
+              <span class="ds-tag border-amberAccent/35 text-amberLight">Passing Year: 2023</span>
+              <h3 class="font-display font-bold text-xl sm:text-2xl text-textPrimary pt-2">School Education (Class 1 – 10)</h3>
+              <p class="font-mono text-xs text-textMuted">Primary &amp; Secondary</p>
+            </div>
+            <div class="hidden md:flex md:col-span-2 justify-center">
+              <div class="timeline-node-dot w-5 h-5 rounded-full bg-obsidian border-2 border-amberAccent"></div>
+            </div>
+            <div class="md:col-span-5">
+              <div class="ds-card rounded-2xl p-6">
+                <h4 class="font-semibold text-lg text-textPrimary">Ravindra Bharathi Public School</h4>
+                <p class="text-sm text-textMuted mt-2">Completed foundational schooling with early interest in computing, problem-solving, and technology.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 10 & 11. CONTACT & FOOTER -->
+  <footer id="contact" class="reveal-section pt-12 pb-12 px-4 sm:px-6 lg:px-8 max-w-[1280px] mx-auto border-t border-white/[0.08]">
+    <div class="ds-card rounded-3xl p-8 sm:p-10 lg:p-12 mb-8 reveal-section-header">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-12">
+        <div class="space-y-4 reveal-stagger-item">
+          <span class="ds-eyebrow">● Get in Touch</span>
+          <h2 class="font-display font-extrabold uppercase text-2xl sm:text-3xl text-textPrimary">
+            Let's <em class="italic text-amber-gradient">Connect</em>
+          </h2>
+          <p class="text-sm text-textMuted">Open to Summer 2027 Internships, collaborative student projects, and engineering discussions.</p>
+        </div>
+
+        <div class="space-y-4 reveal-stagger-item">
+          <span class="font-mono text-xs uppercase tracking-[0.2em] text-amberLight">● Social Profiles</span>
+          <div class="flex flex-col space-y-2.5 pt-1">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=tarunnainavarapu0411@gmail.com" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between py-2.5 border-b border-white/10 text-textPrimary hover:text-amberLight transition-colors hover-target">
+              <span class="font-display font-semibold text-lg">Gmail <span class="font-mono text-[11px] text-textMuted font-normal ml-1">• Primary</span></span>
+              <svg class="w-5 h-5 transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10"/></svg>
+            </a>
+            <a href="https://discord.com/users/723782442065854516" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between py-2.5 border-b border-white/10 text-textPrimary hover:text-amberLight transition-colors hover-target">
+              <span class="font-display font-semibold text-lg">Discord</span>
+              <svg class="w-5 h-5 transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/nainavarapu-tarun-1aa66840a/" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between py-2.5 border-b border-white/10 text-textPrimary hover:text-amberLight transition-colors hover-target">
+              <span class="font-display font-semibold text-lg">LinkedIn</span>
+              <svg class="w-5 h-5 transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10"/></svg>
+            </a>
+            <a href="https://github.com/Tarunxd04" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between py-2.5 border-b border-white/10 text-textPrimary hover:text-amberLight transition-colors hover-target">
+              <span class="font-display font-semibold text-lg">GitHub</span>
+              <svg class="w-5 h-5 transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="flex flex-col justify-between space-y-6 reveal-stagger-item">
+          <div class="space-y-3">
+            <span class="font-mono text-xs uppercase tracking-[0.2em] text-textMuted">● Identity &amp; Navigation</span>
+            <p class="text-sm text-zinc-300 leading-relaxed"><strong class="text-textPrimary">Nainavarapu Tarun</strong> — Computer Science Student | Software Engineering &amp; Agentic AI.</p>
+            <nav aria-label="Footer Navigation" class="flex flex-wrap gap-x-4 gap-y-1.5 pt-2 text-xs font-mono text-textMuted">
+              <a href="#about" class="hover:text-amberLight transition-colors">About</a>
+              <a href="#projects" class="hover:text-amberLight transition-colors">Projects</a>
+              <a href="#mindset" class="hover:text-amberLight transition-colors">Mindset</a>
+              <a href="#tech-stack" class="hover:text-amberLight transition-colors">Skills</a>
+              <a href="#ai-interests" class="hover:text-amberLight transition-colors">AI Interests</a>
+              <a href="#education" class="hover:text-amberLight transition-colors">Education</a>
+            </nav>
+          </div>
+          <div>
+            <button id="back-to-top" type="button" class="ds-btn-secondary px-5 py-2.5 text-xs font-mono uppercase tracking-widest hover-target">
+              <span>Back to Top</span>
+              <svg class="w-4 h-4 text-amberLight" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-textMuted">
+      <span>© 2026 Nainavarapu Tarun (Tarun.dev). All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script defer src="script.js"></script>
+</body>
+</html>
